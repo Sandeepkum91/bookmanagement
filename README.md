@@ -114,12 +114,3 @@ The app uses CRUDCRUD.com as a mock API. To set up your own API:
 
 
 
-
-
-
-
-## 📞 Support
-
-
-
----
